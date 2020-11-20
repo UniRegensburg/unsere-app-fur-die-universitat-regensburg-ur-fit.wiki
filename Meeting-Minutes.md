@@ -1,9 +1,11 @@
 We try to protocoll our team meetings and publish these meeting minutes here.
+
 Please add new notes on top.
 
 ***
 
 ### 20-11-2020
+logged by marie
 (first team meeting)
 
 **Anforderungen**
