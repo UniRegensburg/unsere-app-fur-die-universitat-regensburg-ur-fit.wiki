@@ -33,7 +33,9 @@ logged by marie
 - per APK im github repo
 - in die Stores zu kommen ist wohl schwierig
 
+
 **ToDos:**
+
 alle -> [flutter](https://flutter.dev/) und [react native](https://reactnative.dev/) anschauen
 
 alle -> mit github-repo vertraut machen
