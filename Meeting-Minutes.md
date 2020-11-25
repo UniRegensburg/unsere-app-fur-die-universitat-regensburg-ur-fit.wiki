@@ -24,7 +24,7 @@ _Besprechung der Anforderungen_ mit Julia und Ronja von URfit
   - Julia schickt Links für die Mediatheken
   - müssen selbst auch Content hochladen können (begeistert von Rollenaufteilung)
   - Umleitung auf Youtube denkbar (das da dann die Videos geöffnet und abspielbar sind), ist bei ADH auch schon so
-- noch nicht klar, welche Infos zu Videos kommen müssen (z.B. soll** nach Zeit geordnet** werden können, Namen sollen gegeben werden) -> **Verschlagwortung zum Filtern**
+- noch nicht klar, welche Infos zu Videos kommen müssen (z.B. soll **nach Zeit geordnet** werden können, Namen sollen gegeben werden) -> **Verschlagwortung zum Filtern**
 - Bsp. Yoga soll doppelt drin sein -> also erreichbar über verschiedene Topics
 - hätten natürlich gern die "Eier legende Wolfmilchsau"
 - fünf große Bereiche im Startbereich -> davon ausgehend
