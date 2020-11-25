@@ -70,6 +70,7 @@ Anforderungen vervollständigen,  in Backlog übertragen und priorisieren
 - Anforderungen in Epics+User Stories
 - Issues als Backlog anlegen (Gedanken über Priorisierung machen)
 -> dann wieder mit Julia und Ronja besprechen für Priorisierung
+- Kanban (Projectboard) im Repo anlegen + gleich mit issues verknüpfen
 - Meeting mit Alex ausmachen (Mail ist raus)
 - Anforderungsdokument von Ronja (Mail ist raus)
 
