@@ -11,40 +11,40 @@ by marie
 _Besprechung der Anforderungen_ mit Julia und Ronja von URfit
 
 - soll auf jeden Fall in Android und iOS laufen -> webbasierte App am besten (löst Speicherprobleme?)
-- Design: bisher Logo fix (Logofamilie: URfit für App), Schrift im corporate Design (geht das?), Farben können wir gemeinsam absprechen und rumprobieren, Struktur von Ronja überlegt und zusammengeschrieben (grundsätzlich aber noch relativ offen, Blöcke aber gesetzt)
+- Design: bisher Logo fix (Logofamilie: URfit für App), Schrift im corporate Design (geht das?), Farben können wir gemeinsam absprechen und rumprobieren, Struktur von Ronja überlegt und zusammengeschrieben (grundsätzlich noch relativ offen, Blöcke aber gesetzt)
 - Profilsystem: anmelden, untereinander verbinden?? Nachrichten schicken?? (Probleme bei Nutzung für Beleidigungen oder DatingApp?!)
 - Gamification bei Sportaktivitäten, Inhalte teilen -> Fakultätsmeisterschaften (weit in die Zukunft gedacht)
 - Videos sollen bereitgestellt sein (eigene Videos hochladen können? Mit vorheriger Kontrolle?)
 - Features schon auch priorisiert (Austausch zum Bsp. weiter hinten, grundsätzliches soll auf jeden Fall rein)
-	○ Uploadbereich vorstellbar, der aber noch nicht freigeschaltet ist
-	○ vlt. verschiedene Rollen (Upload zuerst nur für Mitarbeiter:innen möglich)
+  - Uploadbereich vorstellbar, der aber noch nicht freigeschaltet ist
+  - vlt. verschiedene Rollen (Upload zuerst nur für Mitarbeiter:innen möglich)
 - Kooperation mit TK und Barmer bestehend/geplant
-	○ die stellen Videos bereit
-	○ Logos müssen auf jeden Fall mit rein!
-	○ Julia schickt Links für die Mediatheken
-	○ müssen selbst auch Content hochladen können (begeistert von Rollenaufteilung)
-	○ Umleitung auf Youtube denkbar (das da dann die Videos geöffnet und abspielbar sind), ist bei ADH auch schon so
-- noch nicht klar, welche Infos zu Videos kommen müssen (z.B. soll nach Zeit geordnet werden können, Namen sollen gegeben werden) -> Verschlagwortung zum Filtern
+  - Videos werden uns bereitgestellt
+  - Logos müssen auf jeden Fall mit rein!
+  - Julia schickt Links für die Mediatheken
+  - müssen selbst auch Content hochladen können (begeistert von Rollenaufteilung)
+  - Umleitung auf Youtube denkbar (das da dann die Videos geöffnet und abspielbar sind), ist bei ADH auch schon so
+- noch nicht klar, welche Infos zu Videos kommen müssen (z.B. soll** nach Zeit geordnet** werden können, Namen sollen gegeben werden) -> **Verschlagwortung zum Filtern**
 - Bsp. Yoga soll doppelt drin sein -> also erreichbar über verschiedene Topics
 - hätten natürlich gern die "Eier legende Wolfmilchsau"
 - fünf große Bereiche im Startbereich -> davon ausgehend
 - feedback an sie erstmal wichtiger (Studierendenpartizipation!)
 - manche Inhalte sollen mit RZ-Account verbunden werden (direkte Verknüpfung mit dem Profil = nur einmalige Anmeldung)
 - "meine Seite": Inhalte schneller zugreifbar dort speichern
-- unsere Einschätzung für Priorisierung gefragt
+- **unsere Einschätzung für Priorisierung ist gefragt**
 - Notifications (auch per Einstellungen festlegen), z.B. für Events (grade: Adventskalender) - die auch per App kommunizieren -> erstmal nicht so wichtig
 - für Events: extra Bereich "Aktuelles"? Inhalte entweder direkt in App oder auf Website? -> oder eher im Archiv über das man alte Inhalte erreichen kann
 - Datenschutz-/Profileinstellungen?
-- Zeitmanagement: Tools oder Infos (Bäume pflanzen = Gamification)
+- Zeitmanagement: Tools oder Infos (Bäume pflanzen = Handy nicht nutzen = Gamification)
 - Mensa: Speiseplan wohl gut erreichbar, fraglich wie es mit Nährstofftabellen und so aussieht (grundsätzliches Infobereich geht eh, auch ohne explizite Werte)
 - Designidee: Leistenmenüs (Reiter) in den einzelnen Blöcken
-- Referenzapps (als Beispiel): Nike FitnessApp (Nike Training Club)
+- **Referenzapps** (als Beispiel): Nike FitnessApp (Nike Training Club)
 - Design aber sehr frei, soll auch von uns kommen
 - nice to have: Profil mit Zielen, Anmeldung mit RZ-Account
 - bei erstem Start: Einstellungen zeigen, Anmeldemöglichkeit, Maßeinheiten, Geschlecht, Datenschutzeinstellung (wer kann mein Profil sehen? …), ABGs bestätigen
-- Sprache: deutsch -  später vielleicht noch andere Sprachen!
+- Sprache: deutsch -  später vielleicht noch andere _Sprachen_!
 - Rechte/Lizenzen für Videos? - abgeklärt mit TK, ADH, … (unklar, ob das nur in Rahmen verwendet werden darf - sind aber bei den auf der Homepage verfügbar, sollte wohl also gehen, klärt Julia also)
-- Recht/Lizenz für die App?!
+- Recht/_Lizenz_ für die App?!
 - Zugriff auf Webmail wär schon wichtig (und würde zur Nutzung motivieren) - denkbar auch Stundenplan oder Kalender (da könnten auch Events drin sein) -> kommt auch auf unsere Kapazitäten an
 - Connections (zum RZ oder so) gerne über Julia anfragen
 
@@ -52,7 +52,7 @@ _Besprechung der Anforderungen_ mit Julia und Ronja von URfit
 
 _Nachbesprechung_
 - welches Framework nehmen wir?
-	○ flutter auch möglich für WebApp?: https://flutter.dev/docs/get-started/web
+  - flutter auch möglich für WebApp?: https://flutter.dev/docs/get-started/web
 - wie können wir RZ-Account verifizieren/authentifzieren?
 - müssen unbedingt mit Alex reden, welches Framework wir nehmen!
 	
@@ -65,10 +65,11 @@ _Nachbesprechung_
 
 **ToDos**
 
-- Anforderungen vervollständigen,  in Backlog übertragen und priorisieren 
+Anforderungen vervollständigen,  in Backlog übertragen und priorisieren
+
 - Anforderungen in Epics+User Stories
 - Issues als Backlog anlegen (Gedanken über Priorisierung machen)
--> dann wieder mit Julia und Ronja besprechen
+-> dann wieder mit Julia und Ronja besprechen für Priorisierung
 - Meeting mit Alex ausmachen (Mail ist raus)
 - Anforderungsdokument von Ronja (Mail ist raus)
 
