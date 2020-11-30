@@ -1,6 +1,6 @@
-We try to protocoll our team meetings and publish these meeting minutes here.
+Wir versuchen unsere Teammeetings zu protokollieren und diese "Meeting Minutes" hier festzuhalten.
 
-Please add new notes on top.
+Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 ***
 
