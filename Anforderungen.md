@@ -1,17 +1,17 @@
 Anforderungen in Form von Epics und User Stories
-------
+=====
 
 
 ***
 
 Anforderungsliste
-------
+=====
 
 ### must have
 
 **App für Android und iOS**, die das vorgegebene Logo nutzt und vorerst nur auf deutsch verfügbar ist
 
-** Authentifizierung mit RZ-Account**
+**Authentifizierung mit RZ-Account**
 
 **Content**
 
