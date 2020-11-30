@@ -7,7 +7,8 @@ Anforderungen in Form von Epics und User Stories
 Anforderungsliste
 =====
 
-### must have
+must have
+-----
 
 **App für Android und iOS**, die das vorgegebene Logo nutzt und vorerst nur auf deutsch verfügbar ist
 
@@ -50,7 +51,8 @@ Anforderungsliste
 - Anmeldung mit RZ-Account
 - Möglichkeit zur Personalisierung anbieten (Einstellungen)
 
-### nice to have
+nice to have
+-----
 
 **Notifications**
 
@@ -81,7 +83,8 @@ nur möglich, wenn man eingeloggt ist
 - Recommendation System vorstellbar
 - Webvariante möglich
 
-### not to be implemented
+not to be implemented
+----
 
 **Nachrichten/Austausch**
 
