@@ -1,6 +1,24 @@
 Anforderungen in Form von Epics und User Stories
 =====
 
+to be done...
+
+muste have
+----
+
+Isi: Content
+
+Marie: Feedback, Einstellungen, Impressum + AGB, Authentifizierung, Erstes Öffnen
+
+nice to have
+----
+
+Manu: Notifications
+
+Fabi: Profil
+
+Oscar: Events, Sonstiges
+
 
 ***
 
@@ -93,4 +111,9 @@ not to be implemented
 **UR-Dienste**
 
 - Uni-Mail und Stundenplan
+
+***
+
+Gemeinsam erstellte Anforderungssammlung und -priorisierung basierend auf der Besprechung vom 30.11.2020.
+
 
