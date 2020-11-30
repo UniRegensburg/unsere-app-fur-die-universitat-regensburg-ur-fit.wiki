@@ -4,6 +4,59 @@ Please add new notes on top.
 
 ***
 
+### 2020-11-30
+
+by marie
+
+**RZ-Account:**
+
+- nur Authentifizierung vs. Zugriff auf Dienste
+- Auth: zwei Wege = ldap + single-sign-on (Webanwendungen) -> öffentlich zugängliche Lösung vom RZ
+  - bekommt Rückmeldung: ob Daten passen, ob Login klappt
+- Dienste: gibt keine API, aber Mails könnte man über entsprechende Protokolle (imap) einbinden
+-> technisch möglich, sinnvoll nicht unbedingt (zweiter eMail-Client)
+
+**Framework:**
+
+- wichtig, Android und iOS zu bedienen
+- Alex würde Webanwendung (progressive WebApp) empfehlen
+- falls es nativ sein soll, eben eher crossplattform
+- Framework für WebApp? -> Alex würde die technische Entscheidung dann treffen, wenn die (main) features bekannt sind und feststehen und ein framework suchen, dass progressive webapp unterstützt (Button auf Home-Bildschirm, Offline-Nutzung, ...)
+  - zu verstehen eher als Sammlung verschiedener APIs
+  - immer im Browser ausgeführt, soll sich aber wie eine native Anwendung anfühlen
+  - mobile first ist das wichtigste bei allen Entschiedungen
+
+- Unterschied: soll die über den Playstore (Reviews, Links, ...?)
+  - technisch gibt nativ keinen Mehrwert
+
+- für spezielle Features müssen wir einfach nachschauen, ob und wie das umsetzbar ist (z.B. Notifications)
+- sollen uns am Ende damit wohlfühlen
+- oder falls was wichtiges nicht umsetzbar ist: erstmal nur als Android-App (Alex glaubt, dass wenn dann technische Probleme aufreten, die in jeder Variante zum Problem werden)
+
+- klassische cross-plattform-Entwicklung: xamarin, cordova
+- wenn Flutter und Co. eh nur Webtechniken nutzen, bieten die keinen Vorteil
+- am Ende müssen wir pragmatische Entscheidung treffen
+
+- müssen liefern, was die Kund:innen und Nutzer:innen wollen -> Kernanforderungen feststellen
+- schnell reinarbeiten (Sprache), zügig UI (nativ aussehend) entwickeln -> frameworks anschauen (Tutorials ausprobieren) + Übersicht vorbereiten, dann diskutieren = ingenieurhafte Entscheidung
+
+**Datenbank:**
+
+- kann Uni einen Server bereitstellen, der fähig ist Videos zu speichern? -> Alex: einen Rechner bereitstellen, wo die Videos drauf sind
+- Roadmap erstellen, wie die Stakeholder sich das in Zukunft vorstellen
+- Alex: einfach auf Youtube hochladen (privat), lässt sich schnell integrieren
+- evtl. problematisch, wenn die Videos verteilt sind und wir sie alle an einem Ort brauchen
+- auch nochmal ansprechen (so ist nämlich der Anfang sehr schwierig) -> erstmal konzentrieren auf Daten, die in Youtube liegen (aber die Abspielquelle schonmal so konzipieren, dass sie auch anderes könnte)
+- Geld: könnte schon da sein (vor allem einmalige Dinge), auf jeden Fall immer kommunizieren -> Alex hat einen Google-Account (den könnte man auch zum Veröffentlichen nutzen)
+
+
+**ToDos**
+
+- anschauen: https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps
+- Anforderungen klären, Features fix machen -> dann nachschauen, welche Features mit welchem Framework machbar sind
+
+***
+
 ### 24-11-2020
 
 by marie
