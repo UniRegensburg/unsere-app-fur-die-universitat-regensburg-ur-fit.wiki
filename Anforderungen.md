@@ -6,9 +6,58 @@ to be done...
 muste have
 ----
 
-Isi: Content
+**- Allgemein -**
 
-Marie: Feedback, Einstellungen, Impressum + AGB, Authentifizierung, Erstes Öffnen
+Als Auftraggeber:in will ich, dass die App für Android und iOS verfügbar ist, um möglichst allen Studierenden die Nutzung zu ermöglichen.
+
+Als Auftraggaber:in will ich, dass die Entwickler:innen das vorgegebene Logo nutzen, damit es zur entwickelten Logofamilie für das Projekt passt.
+
+Als Auftraggaber:in will ich, dass die App vorerst auf deutsch umgesetzt wird, da die meisten Studierenden deutsche Muttersprachler sind.
+
+
+**- Authentifizierung -**
+
+Als Auftraggeber:in will ich, dass Nutzer:innen sich per RZ-Account als Angehörige der Universität Regensburg identifizieren, da die - von Kooperationspartnern bereitgestellten - Inhalte nur für Mitglieder der Universität verfügbar sein sollen.
+
+
+**- Content -**
+
+_(zu ergänzen von Isi)_
+
+
+**- Feedback -**
+
+Als Auftraggeber:in will ich, dass die Nutzer:innen die Möglichkeit haben, Feedback zu App zu geben, um Rückmeldungen zur Qualität der App, Problemen, etc. zu bekommen.
+
+Als Nutzer:in will ich Feedback zur App geben können, um meine Eindrücke, Probleme, Anregungen, etc. zu kommunizieren.
+
+
+**- Einstellungen -**
+
+Als Nutzer:in möchte ich (falls nötig), Einstellungen zu Themen wie Benachrichtigungen, Datenweitergabe und -speicherung, meinem Profil oder meinen Präferenzen vornehmen können, um die App auf meine Bedürfnisse hin zu Personalisieren.
+    
+Als Nutzer:in möchte ich mich aus der App abmelden können, um die Verknüpfung mit meinem RZ-Account zu unterbrechen oder zu beenden.
+
+
+**- Impressum + AGB -**
+
+Als Nutzer:in ist mir wichtig, dass die App ein Impressum hat, um die Herkunft bzw. die Verantwortlichkeit der bzw. für die Inhalte nachvollziehen zu können.
+
+Als Auftraggeber:in ist mir wichtig, dass die App ein Impressum hat, um meinen Pflichten im Rahmen des Telemediengesetzes nachzukommen.
+
+Als Nutzer:in ist mir wichtig, die AGB der App zu kennen, um zu wissen, welchen Bedingungen ich mit der Nutzung der App zustimme.
+
+Als Auftraggeber:in ist mir wichtig, Allgemeine Geschäftbedingungen (AGB) für die Nutzung der App festzulegen, um mich rechtlich abzusichern.
+
+
+**- Erste Nutzung der App -** 
+
+Aus den oben genannten Punkten (Authentifizierung und ABG) wird klar: Als Auftraggeber:in will ich, dass Nutzer:innen vor der Nutzung der App - also beim ersten Öffnen nach der Installation -, den AGB zustimmen und sich über eine Anmeldung als Mitglieder der Universität Regensburg authentifizieren.
+
+Als Nutzer:in möchte ich darüber hinaus vor der Nutzung der App - also beim ersten Öffnen nach der Installation -, auf die Möglichkeit der Personalisierung durch verschiedene Einstellungen hingewiesen werden.
+
+
+
 
 nice to have
 ----
