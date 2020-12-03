@@ -66,7 +66,27 @@ Manu: Notifications
 
 Fabi: Profil
 
-Oscar: Events, Sonstiges
+**- Events -** 
+
+Als Auftraggeber:in möchte ich die Nutzer:innen durch die App über geplante Events informieren können und diese gegebenenfalls für mehr Informationen auf eine externe Website verlinken.
+
+Als Nutzer:in möchte ich über geplante Events informiert werden und die Möglichkeit haben, eine Push Mitteilung zu erhalten sollte ein neues Event angekündigt werden
+
+Als Nutzer:in sollte es mir möglich sein vergangene Events erneut anzusehen, um Übungen die mir gefallen haben zu wiederholen
+
+**- Sonstiges -** 
+
+Als Auftraggeber:in möchte ich, dass die Nutzer:innen Punkte erhalten, wenn sie Aktivitäten in der App machen, um den Nutzer zu motivieren die App aktiv zu nutzen und sie weiter zu empfehlen. 
+
+Als Nutzer:in möchte ich durch Aktivitäten in der App Punkte sammeln, um mich mit anderen messen zu können
+
+Als Auftraggeber:in möchte ich einzelne Inhalte vorschlagen und diese zum Beispiel auf der Startseite der App anzeigen können
+
+Als Auftraggeber:in möchte ich die App als Webvariante, damit Nutzer unabhängig vom Betriebssystem des Smartphones darauf zugreifen können
+
+ODER
+
+Als Auftraggeber:in möchte ich die App sowohl im Play Store als auch im App Store, damit die Nutzer:innen sich diese bequem herunterladen und nutzen können.
 
 
 ***
