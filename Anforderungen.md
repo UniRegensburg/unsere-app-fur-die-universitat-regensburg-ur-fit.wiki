@@ -62,7 +62,18 @@ Als Nutzer:in möchte ich darüber hinaus vor der Nutzung der App - also beim er
 nice to have
 ----
 
-Manu: Notifications
+**- Notifications -**
+
+Als Auftrageber:in möchte ich, dass die Nutzer:innen verschiedene Meldungen und Erinnerungen durch die App bekommen können, damit die Studierenden auf geplante Events reagieren können und bestimmte Meldungen und Informationen hervorgehoben werden können.
+
+Als Nutzer:in möchte ich die Möglichkeit besitzen, die Meldungen der App zu jeder Zeit ein und ausschalten zu können, oder die einzelnen Kategorien anpassen zu können, über die ich Meldungen von der App erhalte.
+
+Als Nutzer:in möchte ich verschiedene Erinnerungen oder Meldungen von der App erhalten, womit ich meine Nutzung der App optimieren kann und neue Informationen oder Erinnerungen erhalten kann.
+
+Als Nutzer:in möchte ich Erinnerungen und Meldungen regelmäßig erhalten und diese über die Optionen und Einstellungen zeitlich anpassen können.
+
+
+
 
 Fabi: Profil
 
