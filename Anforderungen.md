@@ -75,7 +75,7 @@ Als Nutzer:in möchte ich Erinnerungen und Meldungen regelmäßig erhalten und d
 
 
 
-Fabi: Profil
+**Fabi: Profil**
 
 **- Events -** 
 
