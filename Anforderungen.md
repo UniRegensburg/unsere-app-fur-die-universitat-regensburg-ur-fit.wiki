@@ -22,8 +22,33 @@ Als Auftraggeber:in will ich, dass Nutzer:innen sich per RZ-Account als Angehör
 
 **- Content -**
 
-_(zu ergänzen von Isi)_
+Als Auftraggeber:in will ich, dass bei Content, der von anderen Anbietern bereitgestellt wird, dies durch eine Logo oder Branding ersichtlich ist, um so die Quelle anzugeben.
 
+
+Als Nutzer:in möchte ich Content zu Entspannung, Fitness oder Stressbewältigung als Video oder Audio Content bereitgestellt bekommen.
+
+Als Auftraggeber:in möchte ich den Nutzern Video und Audio Content zu Entspannung, Fitness oder Stressbewältigung über die App bereitstellen können, um diesen so den Zugang dazu zu erleichtern.
+
+Als Nutzer:in möchte ich Content nach Länge sortieren können, um so schneller ein für mich passendes Video zu finden.
+
+Als Auftraggeber:in möchte ich Content (Videos) über den Browser hochladen können, um so selbstständig neuen Content hinzufügen zu können.
+
+
+Als Auftraggeber:in möchte ich den Nutzern den aktuellen Mensaplan in der App anzeigen können, damit diese die gesunde Ernährung anwenden zu können.
+
+Als Nutzer:in möchte ich Nährstofftabellen in der App einsehen können, um so Informationen zu erhalten wie viel ich von welchen Stoffen brauche und woher ich diese bekomme.
+
+Als Auftraggeber:in möchte ich den Nutzer mit einem Mythencheck über bestimmte Mythen aufklären.
+
+
+Als Auftraggeber:in möchte ich den Content mit bestimmten Tags versehen können, um so eine Suche für die Nutzer zu ermöglichen.
+
+ls Nutzer:in möchte ich den Content nach Tags, bestimmten Titeln oder der Länge eines Videos durchsuchen können, um nicht den ganzen Content nach etwas passendem durchsuchen zu müssen.
+
+
+Als Nutzer:in möchte ich meine favorisierten Inhalte gesammelt angezeigt bekommen, um diese schneller zugänglich zu haben.
+
+Als Nutzer:in möchte ich bei einer erneuten Anmeldung, auf einem anderen Gerät, nicht meine Favoriten (und gesammelten Punkte) verlieren.
 
 **- Feedback -**
 
