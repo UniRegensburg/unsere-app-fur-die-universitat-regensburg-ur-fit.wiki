@@ -43,7 +43,7 @@ Als Auftraggeber:in möchte ich den Nutzer mit einem Mythencheck über bestimmte
 
 Als Auftraggeber:in möchte ich den Content mit bestimmten Tags versehen können, um so eine Suche für die Nutzer zu ermöglichen.
 
-ls Nutzer:in möchte ich den Content nach Tags, bestimmten Titeln oder der Länge eines Videos durchsuchen können, um nicht den ganzen Content nach etwas passendem durchsuchen zu müssen.
+Als Nutzer:in möchte ich den Content nach Tags, bestimmten Titeln oder der Länge eines Videos durchsuchen können, um nicht den ganzen Content nach etwas passendem durchsuchen zu müssen.
 
 
 Als Nutzer:in möchte ich meine favorisierten Inhalte gesammelt angezeigt bekommen, um diese schneller zugänglich zu haben.
