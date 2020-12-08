@@ -3,6 +3,24 @@ Wir versuchen unsere Teammeetings zu protokollieren und diese "Meeting Minutes" 
 Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 ***
+### 2020-12-08
+
+by manu
+
+- **webbasierte** app - **nicht** in den appstore
+- inhalte sind öffentlich erreichbar, bestimmte nicht öffentlich -> soll nur für studierende erreichbar sein (authentifizierung) siehe game of tuk (uni kaiserslauten)
+- wohlbefinden statt stressbewältigung als kategorie
+- anbindung über mensa api (alexs repo)
+- mythencheck verweise auf externe seiten 
+- videos der tk müssen noch überprüft werden ob sie auf yt verfügbar sind
+- anzahl der videos? eigene verschlagwortung oder herausziehen aus informationen
+
+- feedback - rating von videos? pinnwand für studierende?
+- impressum + agb -> absprache mit rechtsabteilung
+- notifications - möglich auf ios (webapp)?
+
+- event system evt auf website ausgelagert (verlinkung)
+- rücksprache bzgl design
 
 ### 2020-11-30
 
