@@ -99,8 +99,6 @@ Als Nutzer:in möchte ich Erinnerungen und Meldungen regelmäßig erhalten und d
 
 **- Profil -**
 
-**Profil**
-
 Als Nutzer:in möchte ich auf meinem Profil meine persönlichen Ziele setzen können, um mich zu selbst zu motivieren.
 
 Als Nutzer:in möchte ich auf meinem Profil meinen Forstschritt zu meinen persönlichen Zielen einsehen, damit ich sehen kann ob und wie gut ich auf meine Ziele hinarbeite.
