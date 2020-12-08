@@ -28,6 +28,8 @@ by manu
 
 - Maximale Flexibilität
 - Technologie: Websockets? Bidirektionale Unterstützung und Framework , welches dies gut unterstützt
+- Erste Überlegungen zu Datenbankgestaltung und Technik (siehe link zu Bild) (NOSQL, Redis?, Mongod? Couch?)
+- Aufgabenzuweisung für einzelne Teammitglieder machen.
 
 ### 2020-11-30
 
