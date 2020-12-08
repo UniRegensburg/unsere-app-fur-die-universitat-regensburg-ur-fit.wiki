@@ -7,6 +7,8 @@ Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 by manu
 
+**Sportteam Meeting**
+
 - **webbasierte** app - **nicht** in den appstore
 - inhalte sind öffentlich erreichbar, bestimmte nicht öffentlich -> soll nur für studierende erreichbar sein (authentifizierung) siehe game of tuk (uni kaiserslauten)
 - wohlbefinden statt stressbewältigung als kategorie
@@ -21,6 +23,11 @@ by manu
 
 - event system evt auf website ausgelagert (verlinkung)
 - rücksprache bzgl design
+
+**Nachbesprechung**
+
+- Maximale Flexibilität
+- Technologie: Websockets? Bidirektionale Unterstützung und Framework , welches dies gut unterstützt
 
 ### 2020-11-30
 
