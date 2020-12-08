@@ -97,10 +97,37 @@ Als Nutzer:in möchte ich verschiedene Erinnerungen oder Meldungen von der App e
 
 Als Nutzer:in möchte ich Erinnerungen und Meldungen regelmäßig erhalten und diese über die Optionen und Einstellungen zeitlich anpassen können.
 
+**- Profil -**
 
+**Profil**
 
+Als Nutzer:in möchte ich auf meinem Profil meine persönlichen Ziele setzen können, um mich zu selbst zu motivieren.
 
-**Fabi: Profil**
+Als Nutzer:in möchte ich auf meinem Profil meinen Forstschritt zu meinen persönlichen Zielen einsehen, damit ich sehen kann ob und wie gut ich auf meine Ziele hinarbeite.
+
+[EPIC] Als Nutzer:in möchte ich statistische Daten über meine Aktivitäten einsehen, um meine persönlichen Leistungen quantifizieren zu können.
+
+- (Als Nutzer:in möchte ich , um meine erbrachte Leistung auf einen Blick zu sehen.)
+
+- (Als Nutzer:in möchte ich sehen, wie sich meine physiologischen Werte durch die meine Aktivitäten verbessert haben, damit ich weiß dass meine Mühen sich lohnen)
+
+- (Als Nutzer:in möchte ich meine statistischen Daten mit anderen Nutzer:innen teilen können, um meine Erfolge meinem sozialen Umfeld mitzuteilen.)
+
+Als Nutzer:in möchte ich mein Bild und meinen Nutzernamen in meinem Profil sehen, damit ich mich mit meinem Profil identifizieren kann.
+
+Als Nutzer:in möchte ich mein Bild und meinen Nutzernamen bearbeiten können, damit mein Profil mich selbst nach außen nach meinen Wünschen repräsentiert.
+
+[EPIC] Als Nutzer:in möchte ich Einstellungen in dem App vornehmen können, um die funktionsweise der App an meine persönlichen Präferenzen anpassen zu können.
+
+- Als Nutzer:in möchte ich die Anzeigesprache der Anwendung anpassen können, um die Inhalte in der Sprache zu konsumieren in der ich am sichersten bin, oder die ich im Moment als am angenehmsten empfinde.
+
+- Als Nutzer:in möchte ich einstellen können, welche _Notifications_ von der Anwendung gesendet werden, um das Level an _Engagement_ der Anwendung mit mir selbst-bestimmt kontrollieren zu können.
+
+- (Als Nutzer:in möchte ich grundlegende physiologische Parameter über mich eintragen können, damit die App die statistische Auswertung meiner Aktivitäten präziser durchführt als wenn der Standardmensch als Berechnungsgrundlage herangezogen würde.)
+
+- (Als Nutzer:in möchte ich meine Präferenzen in Bezug auf Sportarten, Dauer und Intensität festlegen können, damit die Anwendung mir primär Workouts vorschlägt, welche meinen Präferenzen entsprechen.)
+
+Als Nutzer:in möchte ich mich aus meinem Profil ausloggen können, um meine persönlichen Daten und aktiven _User Engagement_ durch die Anwendung (zum Beispiel durch Push-Notifications) zu schützen.
 
 **- Events -** 
 
