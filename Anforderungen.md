@@ -10,9 +10,9 @@ muste have
 
 Als Auftraggeber:in will ich, dass die App für Android und iOS verfügbar ist, um möglichst allen Studierenden die Nutzung zu ermöglichen.
 
-Als Auftraggaber:in will ich, dass die Entwickler:innen das vorgegebene Logo nutzen, damit es zur entwickelten Logofamilie für das Projekt passt.
+Als Auftraggeber:in will ich, dass die Entwickler:innen das vorgegebene Logo nutzen, damit es zur entwickelten Logofamilie für das Projekt passt.
 
-Als Auftraggaber:in will ich, dass die App vorerst auf deutsch umgesetzt wird, da die meisten Studierenden deutsche Muttersprachler sind.
+Als Auftraggeber:in will ich, dass die App vorerst auf deutsch umgesetzt wird, da die meisten Studierenden deutsche Muttersprachler sind.
 
 
 **- Authentifizierung -**
@@ -25,9 +25,9 @@ Als Auftraggeber:in will ich, dass Nutzer:innen sich per RZ-Account als Angehör
 Als Auftraggeber:in will ich, dass bei Content, der von anderen Anbietern bereitgestellt wird, dies durch eine Logo oder Branding ersichtlich ist, um so die Quelle anzugeben.
 
 
-Als Nutzer:in möchte ich Content zu Entspannung, Fitness oder Stressbewältigung als Video oder Audio Content bereitgestellt bekommen.
+Als Nutzer:in möchte ich Content zu Entspannung, Fitness oder Wohlebfinden als Video oder Audio Content bereitgestellt bekommen.
 
-Als Auftraggeber:in möchte ich den Nutzern Video und Audio Content zu Entspannung, Fitness oder Stressbewältigung über die App bereitstellen können, um diesen so den Zugang dazu zu erleichtern.
+Als Auftraggeber:in möchte ich den Nutzern Video und Audio Content zu Entspannung, Fitness oder Wohlbefinden über die App bereitstellen können, um diesen so den Zugang dazu zu erleichtern.
 
 Als Nutzer:in möchte ich Content nach Länge sortieren können, um so schneller ein für mich passendes Video zu finden.
 
@@ -165,7 +165,7 @@ must have
 **Content**
 
 - Content, der von anderen Anbietern bereit gestellt wird, muss als solcher erkennbar sein (z.B. Logo, Branding)
-- Entspannung, Fitness, Stressbewältigung
+- Entspannung, Fitness, Wohlbefinden
   - Video-/Audiocontent
   - sortierbar nach **Zeit**
   - Uploadbereich im Browser, sodass die AG neue Videos hochladen und taggen kann
