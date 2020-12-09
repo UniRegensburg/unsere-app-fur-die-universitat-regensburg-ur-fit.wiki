@@ -1,7 +1,5 @@
-Anforderungen in Form von Epics und User Stories
+Funktionale Anforderungen in Form von Epics und User Stories
 =====
-
-to be done...
 
 muste have
 ----
