@@ -1,7 +1,7 @@
 # Workflow
 
 ## Extended GitFlow Branching
-We use a specific branching model, which extends the [GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) branching modell. The GitFlow branching modell defines five specific types of branches.
+We use a specific branching model, which extends the [GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) branching model. The GitFlow branching model defines five specific types of branches.
 
 ### 1. Master
 The **master** branch is the origin and first branch of the project. It contains only stable, working releases of the project. You should never push to it and it gets only extended by finishing a **release** or **hotfix** branch per merging. A **master** branch should always get a versioning.
@@ -16,15 +16,15 @@ The **hotfix** branch is a temporary branch, which should get created when the c
 
 While we stick to those branching principles we extend those with some implementing conventions:
 ### No direct pushes to development
-Every commit will take place in either a **feature**, a **release** or an **hotfix**. Only the inital commits can be direct pushes to the underlying branch (e.g. **master** and **development**)
+Every commit will take place in either a **feature**, a **release** or an **hotfix**. Only the initial commits can be direct pushes to the underlying branch (e.g. **master** and **development**)
 ### Every issue is a new branch
-To prevent searching for the right branch(es) when working on one or more issues, every issue should get formulated as a specific **feature** or **hotfix**, so that a seperate branch can be created for it.
+To prevent searching for the right branch(es) when working on one or more issues, every issue should get formulated as a specific **feature** or **hotfix**, so that a separate branch can be created for it.
 ### Notification on hotfix
 Once there is the need to create an **hotfix**, every member should get informed, so they can prepare to merge the hotfix in their current working branch (**feature**).
 
-## Naming conventions inside github
-To provide consistancy over the whole project - we decided to give all places on github, whiich are accessible by us or future developers a specific naming convention:
+## Naming conventions inside GitHub
+To provide consistency over the whole project - we decided to give all places on GitHub, which are accessible by us or future developers a specific naming convention:
 ### Issue and branch naming convention
-Issues should always start with a number and create a specific branch starting with the issue number. After the number, the title of the issue is followed, starting with an uppercase letter and following conventional english. For the branch, the number is followed by a whitespace and the title of the connected issue.
+Issues should always start with a number and create a specific branch starting with the issue number. After the number, the title of the issue is followed, starting with an uppercase letter and following conventional English. For the branch, the number is followed by a whitespace and the title of the connected issue.
 ### Wiki
-Everything inside the wiki should be preferrebly in english. In some situations, a german version can be used instead.
+Everything inside the wiki should be preferably in English. In some situations, a German version can be used instead.
