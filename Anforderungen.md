@@ -97,6 +97,8 @@ Als Nutzer:in möchte ich Erinnerungen und Meldungen regelmäßig erhalten und d
 
 **- Profil -**
 
+Als Nutzer:in möchte ich von meinem Profil auf `Meine Seite` zugreifen, um dort meine hinterlegten Inhalte/Favoriten zu sehen.
+
 Als Nutzer:in möchte ich auf meinem Profil meine persönlichen Ziele setzen können, um mich zu selbst zu motivieren.
 
 Als Nutzer:in möchte ich auf meinem Profil meinen Forstschritt zu meinen persönlichen Zielen einsehen, damit ich sehen kann ob und wie gut ich auf meine Ziele hinarbeite.
@@ -115,9 +117,13 @@ Als Nutzer:in möchte ich mein Bild und meinen Nutzernamen bearbeiten können, d
 
 [EPIC] Als Nutzer:in möchte ich Einstellungen in dem App vornehmen können, um die funktionsweise der App an meine persönlichen Präferenzen anpassen zu können.
 
+- Als Nutzer:in möchte ich auf Einstellungen zum Datenschutz zugreifen können, um selbst bestimmt meine Privatsphäre zu schützen.
+
 - Als Nutzer:in möchte ich die Anzeigesprache der Anwendung anpassen können, um die Inhalte in der Sprache zu konsumieren in der ich am sichersten bin, oder die ich im Moment als am angenehmsten empfinde.
 
-- Als Nutzer:in möchte ich einstellen können, welche _Notifications_ von der Anwendung gesendet werden, um das Level an _Engagement_ der Anwendung mit mir selbst-bestimmt kontrollieren zu können.
+- Als Nutzer:in möchte ich Maßeinheiten für die Anwendung anpassen können, damit die Einheiten in der App mit den mir vertrauten übereinstimmen.
+
+- Als Nutzer:in möchte ich einstellen können, welche Benachrichtigungen von der Anwendung gesendet werden, um das Level an _Engagement_ der Anwendung mit mir selbst-bestimmt kontrollieren zu können.
 
 - (Als Nutzer:in möchte ich grundlegende physiologische Parameter über mich eintragen können, damit die App die statistische Auswertung meiner Aktivitäten präziser durchführt als wenn der Standardmensch als Berechnungsgrundlage herangezogen würde.)
 
