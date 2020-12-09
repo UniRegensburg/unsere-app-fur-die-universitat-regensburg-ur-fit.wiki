@@ -12,9 +12,10 @@ by manu
 - **webbasierte** app - **nicht** in den appstore
 - inhalte sind öffentlich erreichbar, bestimmte nicht öffentlich -> soll nur für studierende erreichbar sein (authentifizierung) siehe game of tuk (uni kaiserslauten)
 - wohlbefinden statt stressbewältigung als kategorie
-- anbindung über mensa api (alexs repo)
+- anbindung über mensa api ([alexs repo](https://github.com/alexanderbazo/URMensa-JSON-API))
 - mythencheck verweise auf externe seiten 
 - videos der tk müssen noch überprüft werden ob sie auf yt verfügbar sind
+  - Videos ADH: [hier](https://www.adh.de/service/hsp-onlinekurse/kurzvideos/) verfügbar, liegen auf Youtube
 - anzahl der videos? eigene verschlagwortung oder herausziehen aus informationen
 
 - feedback - rating von videos? pinnwand für studierende?
