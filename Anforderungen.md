@@ -1,7 +1,7 @@
 Funktionale Anforderungen in Form von Epics und User Stories
 =====
 
-muste have
+must have
 ----
 
 **- Allgemein -**
