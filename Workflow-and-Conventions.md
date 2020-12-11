@@ -14,15 +14,21 @@ The **feature** branch is a temporary branch, which can exist multiple times ins
 ### 5. Hotfix
 The **hotfix** branch is a temporary branch, which should get created when the current released **master** isn't working correctly. It's forked from the latest **master** version and once finished, it should get merged into every other branch or at least back into **master** and **development**.
 ### 6. NEW: Fix
-The **fix** branch is a temporary branch, which should get created when the current development branch contains a specific bug or issue, which souldn't get dissolved into a **feature**. It works like the **feature** branch and merges back into **development**, but not with the purpose to implement a specific feature.
+The **fix** branch is a temporary branch, which should get created when the current development branch contains a specific bug or issue, which shouldn't get dissolved into a **feature**. It should be merged into **development** as well as **release** branches.
 
 
 
+## Additional Guidelines
 While we stick to those branching principles we extend those with some implementing conventions:
 ### No direct pushes to development
-Every commit will take place in either a **feature**, a **release**, a **fix** or an **hotfix**. Only the initial commits can be direct pushes to the underlying branch (e.g. **master** and **development**)
+Every commit will take place in either a **feature**, a **release**, a **fix** or an **hotfix**. Only the initial commits can be direct pushes to the underlying branch (e.g. **master** and **development**).
+
+### Quality Control
+Before every merge a Code-Review needs to be done. One `Reviewer` is the minimum requirement for approving a pull request. It is the `Reviewers` responsibility to merge an approved pull request. If a merge conflict occurs the code author and reviewer work together in order to resolve the merge conflict.
+
 ### Every issue is a new branch
 To prevent searching for the right branch(es) when working on one or more issues, every issue should get formulated as a specific **feature** or **hotfix**, so that a separate branch can be created for it.
+
 ### Notification on hotfix
 Once there is the need to create an **hotfix**, every member should get informed, so they can prepare to merge the hotfix in their current working branch (**feature**).
 
