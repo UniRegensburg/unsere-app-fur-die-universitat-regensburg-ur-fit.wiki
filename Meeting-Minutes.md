@@ -7,12 +7,6 @@ Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 by marie
 
-**topics:**
-- git workflow
-- naming conventions
-
-
-
 - naming conventions gemeinsam durchgegangen und finalisiert ([hier](https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-ur-fit/wiki/Workflow-and-Conventions) festgehalten)
 - Oscar hat React schon ausprobiert (UI dauert da wohl etwas länger...)
 - Fabi hat sich schon einige Frameworks angeschaut -> wird die auf einer neuen Wiki-Seite festhalten (link folgt)
