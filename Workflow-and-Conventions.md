@@ -28,7 +28,7 @@ Once there is the need to create an **hotfix**, every member should get informed
 
 ![branch flow graphic](https://cdn.discordapp.com/attachments/785428376310775827/786953896819818516/GitGraphs.png)
 
-## Naming conventions inside GitHub
+## Naming conventions inside git/GitHub
 To provide consistency over the whole project - we decided to give all places on GitHub, which are accessible by us or future developers a specific naming convention:
 
 ### Issue and branch naming convention
@@ -39,10 +39,10 @@ To provide consistency over the whole project - we decided to give all places on
 - Every Issue is given a descriptive title
 
 #### Feature:
-When creating a specific branch this issue number is used for reference. The branch name begins with the assigned label. After the number, a shortened version of the issue title follows in pascal case.
+When creating a specific branch this issue number is used for reference. The branch name begins with the assigned label. After the number, a shortened version of the issue title follows in pascal case. Pls reference detailed syntax below.
 
-- Syntax:`label/##_ShortTitle`
-- Example: `feat/42_AddUserImageToProfile`
+- Syntax:`label/#number_ShortTitle`
+- Example: `feat/#42_AddUserImageToProfile`
 
 #### Branch Labels:
 - `feat`
@@ -50,6 +50,12 @@ When creating a specific branch this issue number is used for reference. The bra
 - `fix`
 - `hotfix`
 - `release`
+
+### Commit Message Conventions
+For the commit title the label and number are taken from the branch. A short title for the commit message is given in conventional English. If deemed necessary, a commit description should be given outlining the code changes in this commit.
+
+- Syntax for commit title: `label/#number: Short title`
+- Example for commit title: `feat/#42: Added user image to profile`
 
 ### Wiki
 Everything inside the wiki should be preferably in English. In some situations, a German version can be used instead.
