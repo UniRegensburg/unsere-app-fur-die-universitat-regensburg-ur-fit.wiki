@@ -13,7 +13,7 @@ The **release** branch is a temporary branch, which prepares stable versions of 
 The **feature** branch is a temporary branch, which can exist multiple times inside the project. It's main purpose is to deliver new features and implementations to the **development** branch thus being the main branch to implement different requirements. Once created, it's forked from the current state of the **development** branch merges back into it, once finished.
 ### 5. Hotfix
 The **hotfix** branch is a temporary branch, which should get created when the current released **master** isn't working correctly. It's forked from the latest **master** version and once finished, it should get merged into every other branch or at least back into **master** and **development**.
-### 6.NEW: Fix
+### 6. NEW Fix
 The **fix** branch is a temporary branch, which should get created when the current development branch contains a specific bug or issue, which souldn't get dissolved into a **feature**. It works like the **feature** branch and merges back into **development**, but not with the purpose to implement a specific feature.
 
 While we stick to those branching principles we extend those with some implementing conventions:
