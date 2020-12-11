@@ -18,7 +18,7 @@ The **fix** branch is a temporary branch, which should get created when the curr
 
 While we stick to those branching principles we extend those with some implementing conventions:
 ### No direct pushes to development
-Every commit will take place in either a **feature**, a **release** or an **hotfix**. Only the initial commits can be direct pushes to the underlying branch (e.g. **master** and **development**)
+Every commit will take place in either a **feature**, a **release**, a **fix** or an **hotfix**. Only the initial commits can be direct pushes to the underlying branch (e.g. **master** and **development**)
 ### Every issue is a new branch
 To prevent searching for the right branch(es) when working on one or more issues, every issue should get formulated as a specific **feature** or **hotfix**, so that a separate branch can be created for it.
 ### Notification on hotfix
