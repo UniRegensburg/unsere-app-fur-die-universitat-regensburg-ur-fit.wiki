@@ -62,6 +62,7 @@ For the commit title the label and number are taken from the branch. A short tit
 
 - Syntax for commit title: `label/#number: Short title`
 - Example for commit title: `feat/#42: Added user image to profile`
+- git command-line command for title with description: `git commit -m "Title" -m "Description .........."`
 
 ### Wiki
 Everything inside the wiki should be preferably in English. In some situations, a German version can be used instead.
