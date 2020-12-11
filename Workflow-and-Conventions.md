@@ -16,6 +16,8 @@ The **hotfix** branch is a temporary branch, which should get created when the c
 ### 6. NEW: Fix
 The **fix** branch is a temporary branch, which should get created when the current development branch contains a specific bug or issue, which souldn't get dissolved into a **feature**. It works like the **feature** branch and merges back into **development**, but not with the purpose to implement a specific feature.
 
+
+
 While we stick to those branching principles we extend those with some implementing conventions:
 ### No direct pushes to development
 Every commit will take place in either a **feature**, a **release**, a **fix** or an **hotfix**. Only the initial commits can be direct pushes to the underlying branch (e.g. **master** and **development**)
@@ -24,9 +26,30 @@ To prevent searching for the right branch(es) when working on one or more issues
 ### Notification on hotfix
 Once there is the need to create an **hotfix**, every member should get informed, so they can prepare to merge the hotfix in their current working branch (**feature**).
 
+![branch flow graphic](https://cdn.discordapp.com/attachments/785428376310775827/786953896819818516/GitGraphs.png)
+
 ## Naming conventions inside GitHub
 To provide consistency over the whole project - we decided to give all places on GitHub, which are accessible by us or future developers a specific naming convention:
+
 ### Issue and branch naming convention
-Issues should always start with a number and create a specific branch starting with the issue number. After the number, the title of the issue is followed, starting with an uppercase letter and following conventional English. For the branch, the number is followed by a whitespace and the title of the connected issue.
+
+#### Issues:
+- Issues are automatically assigned a number by github.
+- Labels are assigned according to the issues role in gitflow
+- Every Issue is given a descriptive title
+
+#### Feature:
+When creating a specific branch this issue number is used for reference. The branch name begins with the assigned label. After the number, a shortened version of the issue title follows in pascal case.
+
+- Syntax:`label/##_ShortTitle`
+- Example: `feat/42_AddUserImageToProfile`
+
+#### Branch Labels:
+- `feat`
+- `refact`
+- `fix`
+- `hotfix`
+- `release`
+
 ### Wiki
 Everything inside the wiki should be preferably in English. In some situations, a German version can be used instead.
