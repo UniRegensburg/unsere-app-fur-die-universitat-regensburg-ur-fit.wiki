@@ -17,9 +17,9 @@ must have
 
 Als Auftraggeber:in will ich, dass die App für Android und iOS verfügbar ist, um möglichst allen Studierenden die Nutzung zu ermöglichen.
 
-[FABI: eig. nicht funktional] Als Auftraggeber:in will ich, dass die Entwickler:innen das vorgegebene Logo nutzen, damit es zur entwickelten Logofamilie für das Projekt passt.
+Als Auftraggeber:in will ich, dass die Entwickler:innen das vorgegebene Logo nutzen, damit es zur entwickelten Logofamilie für das Projekt passt.
 
-[FABI: eig. nicht funktional] Als Auftraggeber:in will ich, dass die App vorerst auf deutsch umgesetzt wird, da die meisten Studierenden deutsche Muttersprachler sind.
+Als Auftraggeber:in will ich, dass die App vorerst auf deutsch umgesetzt wird, da die meisten Studierenden deutsche Muttersprachler sind.
 
 
 **- Authentifizierung -**
