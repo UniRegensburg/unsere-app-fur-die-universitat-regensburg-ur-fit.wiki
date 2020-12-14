@@ -1,3 +1,12 @@
+Nicht-funktionale Anforderungen
+=====
+
+- Die Anwendung soll leicht durch zukünftige Entwicklungsteams erweiterbar sein.
+- Die Anwendung soll mit zukünftig geänderten oder neuen Anforderungen gut umgehen können.
+- Die Inhalte der Anwendung sollen, aus Gründen des Lizenzierung und zur Bildung eines Gemeinschaftsgefühls nur Mitgliedern der Universität zur verfügung stehen.
+- Die Anwendung soll das Corporate-Design der Universität nutzen.
+- Die Anwendung soll zunächst in Deutscher Sprache verfügbar sein, aber die Möglichkeit bieten weitere Sprachen hinzuzufügen.
+
 Funktionale Anforderungen in Form von Epics und User Stories
 =====
 
@@ -8,9 +17,9 @@ must have
 
 Als Auftraggeber:in will ich, dass die App für Android und iOS verfügbar ist, um möglichst allen Studierenden die Nutzung zu ermöglichen.
 
-Als Auftraggeber:in will ich, dass die Entwickler:innen das vorgegebene Logo nutzen, damit es zur entwickelten Logofamilie für das Projekt passt.
+[FABI: eig. nicht funktional] Als Auftraggeber:in will ich, dass die Entwickler:innen das vorgegebene Logo nutzen, damit es zur entwickelten Logofamilie für das Projekt passt.
 
-Als Auftraggeber:in will ich, dass die App vorerst auf deutsch umgesetzt wird, da die meisten Studierenden deutsche Muttersprachler sind.
+[FABI: eig. nicht funktional] Als Auftraggeber:in will ich, dass die App vorerst auf deutsch umgesetzt wird, da die meisten Studierenden deutsche Muttersprachler sind.
 
 
 **- Authentifizierung -**
