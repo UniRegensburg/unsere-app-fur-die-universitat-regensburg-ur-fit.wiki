@@ -1,7 +1,30 @@
-CSS Frameworks
+UI Frameworks
 ---
+[**Material Web Components**](https://material.io/develop/web)
+- lightweight
+- built for mobile
+- suffisticated
+
+[**Material Components for Preact**](https://material.preactjs.com/)
+- lightweight
+- should be smooth sailing with preact framework
+
+[**UIKit**](https://getuikit.com/)
+- lightweight
+- very clean design
+- unopinionated design (not android or ios like)
+
+[**Framework7**](https://framework7.io/)
+- loads of features
+- clean design
+- not used in big projects (where is the catch?)
+
+[**Onsen**](https://onsen.io/)
+- not a lot of features
+
 [**Ionic Framework**](https://ionicframework.com/)
 - cross plattform ui toolkit
+- does more than we need
 
 Frontend Helpers
 ---
@@ -13,25 +36,31 @@ Frontend Helpers
 
 Frontend Javascript
 ---
+[**Preact**](https://preactjs.com/)
+- React but super lightweight (80% lighter and 20% faster)
+- Very good PWA support
+
 [**React**](https://reactjs.org/):
 - widely used
 - declarative
 - built in reactivity
 - template and js in one file
+- good PWA support
 
-[**Vue**](https://vuejs.org/):
+[**Vue3**](https://vuejs.org/):
 - gaining popularity
 - declarative
 - built in reactivity
 - template and js seperate or together in one page
 
 [**Angular**](https://angular.io/)
-- ?
+- likely too complex for us, more functionality than we need
 - probably good PWA support
 
-[**Ploymer**](https://www.polymer-project.org/)
+[**Polymer (aka Lit-Element)**](https://www.polymer-project.org/)
 - good PWA support
 - based on web-components approach
+- lightweight
 
 Frontend state management
 ---
@@ -39,6 +68,7 @@ Frontend state management
 - global state for the client
 - ensures one way data flow for the client application
 - integrates nicely with frontend framework
+- likely to much for us
 
 [**Vuex**](https://vuex.vuejs.org/#what-is-a-state-management-pattern) for Vue
 - redux implementation for vuejs
@@ -89,3 +119,9 @@ Tooling
 
 [**markable**](https://maskable.app/)
 - tool for generating icons
+
+[**create-react-app**](https://create-react-app.dev/)
+- create ready-to-go react project
+
+[**preact-cli**](https://preactjs.com/cli)
+- create ready-to-go preact project
