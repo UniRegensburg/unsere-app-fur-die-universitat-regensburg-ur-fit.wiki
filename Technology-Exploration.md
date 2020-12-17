@@ -120,6 +120,9 @@ Tooling
 [**markable**](https://maskable.app/)
 - tool for generating icons
 
+[**pwa-asset-generator**](https://github.com/onderceylan/pwa-asset-generator)
+- can gereate assets for pwa manifest file
+
 [**create-react-app**](https://create-react-app.dev/)
 - create ready-to-go react project
 
