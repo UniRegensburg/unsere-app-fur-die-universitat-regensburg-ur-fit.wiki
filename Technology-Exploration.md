@@ -134,7 +134,7 @@ Testing
 ---
 
 [**Mocka**](https://mochajs.org/)
-- JS test framework für nodejs
+- JS test framework für nodejs (alternative for jest)
 
 [**Chai**](https://www.chaijs.com/)
 - assertion library (syntax for testing kind of)
@@ -143,6 +143,12 @@ Testing
 [**preact-jsx-chai**](https://github.com/developit/preact-jsx-chai)
 - extends chai with support for JSX (this is how we write html templates)
 - extends chai for suppurt of preact components
+
+[**Jest**](https://jestjs.io/)
+- Js test framework (alternative for mocka)
+
+[**jest-preset-preact**](https://github.com/preactjs/jest-preset-preact)
+- preset containing all required configuration für preact
 
 Tooling
 ---
