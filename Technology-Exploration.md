@@ -34,6 +34,10 @@ Frontend Helpers
 [**Lodash**](https://lodash.com/)
 - the all and mighty
 
+[**RxJS**](https://rxjs-dev.firebaseapp.com/guide/overview)
+- Library for composing asynchronous and event-based programs by using observable sequences
+- helper um den Umgang mit Events und Asynchronem Verhalten
+
 Frontend Javascript
 ---
 [**Preact**](https://preactjs.com/)
