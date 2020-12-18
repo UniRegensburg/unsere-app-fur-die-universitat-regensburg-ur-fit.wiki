@@ -68,11 +68,17 @@ Frontend Javascript
 
 Frontend state management
 ---
+
 [**Redux**](https://redux.js.org/) for React
 - global state for the client
 - ensures one way data flow for the client application
 - integrates nicely with frontend framework
 - likely to much for us
+
+[**redux-zero**](https://github.com/redux-zero/redux-zero)
+- funktioniert sehr ähnlich zu Redux
+- ist allerdings deutlich kleiner
+- funktioniert etwas anders als Redux und sollte grundsätzlich einfacher nutzbar sein
 
 [**Vuex**](https://vuex.vuejs.org/#what-is-a-state-management-pattern) for Vue
 - redux implementation for vuejs
