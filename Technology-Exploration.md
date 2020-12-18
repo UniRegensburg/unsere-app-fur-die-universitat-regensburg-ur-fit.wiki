@@ -130,6 +130,20 @@ Language
 - Stronger typing for javascript
 - improves ide suggestions
 
+Testing
+---
+
+[**Mocka**](https://mochajs.org/)
+- JS test framework für nodejs
+
+[**Chai**](https://www.chaijs.com/)
+- assertion library (syntax for testing kind of)
+- should work nicely with mocka
+
+[**preact-jsx-chai**](https://github.com/developit/preact-jsx-chai)
+- extends chai with support for JSX (this is how we write html templates)
+- extends chai for suppurt of preact components
+
 Tooling
 ---
 [**Lighthouse**](https://developers.google.com/web/tools/lighthouse/)
