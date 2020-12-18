@@ -85,6 +85,11 @@ Frontend state management
 
 Web-Gateway (not official lingo)
 ---
+
+[**preact-router**](https://github.com/preactjs/preact-router)
+- simple rounting for preact components
+- can connect pract components with the address bar
+
 [**service-worker**](https://web.dev/)
 - läuft permanent im Hintergrund
 - interagiert mit Cache und Smartphone-Systemen
