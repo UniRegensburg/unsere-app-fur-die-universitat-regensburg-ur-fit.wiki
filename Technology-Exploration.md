@@ -79,6 +79,7 @@ Frontend state management
 - funktioniert sehr ähnlich zu Redux
 - ist allerdings deutlich kleiner
 - funktioniert etwas anders als Redux und sollte grundsätzlich einfacher nutzbar sein
+- konzipiert für preact
 
 [**Vuex**](https://vuex.vuejs.org/#what-is-a-state-management-pattern) for Vue
 - redux implementation for vuejs
