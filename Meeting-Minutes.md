@@ -3,6 +3,31 @@ Wir versuchen unsere Teammeetings zu protokollieren und diese "Meeting Minutes" 
 Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 ***
+### 2020-12-18
+
+Offener Diskurs über User Interface Gestaltung und Aufbau
+- Isi zeigt erste Design Exploration
+-> Erstes Konzept: Farbliche Einordnung der verschiedenen Aktivitätenkategorie
+- Heidenelkenrot wird leider nicht in das Design mit aufgenommen 😢 
+- Buttons vs Icons für Kategriescreen
+
+Übergang zu Arbeitsaufteilung im Team:
+- Manu schlägt Aufteilung in kleinere Teams vor
+- Festlegen erster Tag-Teams: Vorschlag 2 Leute Backend, 1 Person API-Recherche, 2 Personen User Interface-Design
+- Aufteilung: Isi und Marie: UI, Oscar: Frontend Code, Fabi und Manu: Backend
+- Teams bleiben erhalten bis 11.01.2021 (Treffen mit Frau Berschik)
+
+Vorläufige technische Festlegungen:
+- Javascript als Sprache und preact als Framework
+- preact-material-components für das frontend
+
+Ziele bis 11.01.2021:
+- Wichtige grundlegende technische und gestalterische Entscheidungen treffen.
+
+by Fabi
+
+
+***
 ### 2020-12-11
 
 by marie
