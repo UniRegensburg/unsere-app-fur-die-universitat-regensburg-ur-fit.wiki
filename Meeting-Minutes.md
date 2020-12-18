@@ -5,6 +5,22 @@ Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 ***
 ### 2020-12-18
 
+by Fabi
+
+Besprechung mit Alex zum Thema Code-Conventions und Workflow im Team (ohne Marie):
+- Wie erfolgt die Zuweisung von Issues an Programmierer:innen?
+- Festlegen von Meilensteinen für die Entwicklung (informel bereits begonnen)
+- MVP definieren (Deadline für dieses MVP: Ende Januar)
+- Formalisierung des Code-Review-Prozesses:
+  - Strategie zur Zuweisung von Reviwer:innen festlegen
+  - Ablauf und Inhalte des Code-Reviews festlegen (z.b. auch Beschreibung)
+- Dokument für finalen Technologie-Stack anlegen und weitergeben
+
+***
+### 2020-12-18
+
+by Fabi
+
 Offener Diskurs über User Interface Gestaltung und Aufbau
 - Isi zeigt erste Design Exploration
 -> Erstes Konzept: Farbliche Einordnung der verschiedenen Aktivitätenkategorie
@@ -23,8 +39,6 @@ Vorläufige technische Festlegungen:
 
 Ziele bis 11.01.2021:
 - Wichtige grundlegende technische und gestalterische Entscheidungen treffen.
-
-by Fabi
 
 
 ***
