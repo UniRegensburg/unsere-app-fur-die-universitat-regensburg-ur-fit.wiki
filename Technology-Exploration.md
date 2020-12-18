@@ -75,7 +75,9 @@ Frontend state management
 
 Web-Gateway (not official lingo)
 ---
-- service-worker
+[**service-worker**](https://web.dev/)
+- läuft permanent im Hintergrund
+- interagiert mit Cache und Smartphone-Systemen
 
 [**Workbox**](https://developers.google.com/web/tools/workbox)
 - library implementing best-practices for caching and routing strategies
