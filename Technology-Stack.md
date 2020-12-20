@@ -44,7 +44,10 @@ _(to be decided)_[**preact-router**](https://github.com/preactjs/preact-router)
 Backend
 ---
 
-**tbd**
+[**MongoDB**](https://www.mongodb.com/try/download/community)
+- standard document database
+- supports filter and indexing
+- search support is unclear
 
 Testing
 ---
