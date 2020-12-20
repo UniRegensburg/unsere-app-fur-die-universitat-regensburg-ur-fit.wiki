@@ -113,6 +113,11 @@ Backend
 - scales sufficiently + fast
 - open source
 
+[**MongoDB**](https://www.mongodb.com/try/download/community)
+- standard document database
+- supports filter and indexing
+- search support is unclear
+
 [**Graph Database**](https://neo4j.com/)
 - very scalable
 - futureproof
