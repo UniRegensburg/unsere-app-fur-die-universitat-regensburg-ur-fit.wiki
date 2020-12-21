@@ -155,6 +155,10 @@ Testing
 [**jest-preset-preact**](https://github.com/preactjs/jest-preset-preact)
 - preset containing all required configuration für preact
 
+[**Puppeteer**](https://github.com/puppeteer/puppeteer)
+- headless chrome browser
+- can be used for UI-Testing
+
 Tooling
 ---
 [**Lighthouse**](https://developers.google.com/web/tools/lighthouse/)
