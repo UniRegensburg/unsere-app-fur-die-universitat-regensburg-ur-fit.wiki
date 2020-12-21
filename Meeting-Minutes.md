@@ -10,6 +10,7 @@ by Fabi
 Teilnehmer: nur Fabi und Alex
 
 Besprechung über den UR-Fit Technologie-Stack:
+- Tech-Stack weitestgehend approved
 - ergänzung von pupeteer für ui testing
 - Vorschlag: für das backend eine geeignete cloud lösung wählen z.b. mongodb atlas oder firebase
 - vorzüge firebase:
