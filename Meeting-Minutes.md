@@ -3,6 +3,59 @@ Wir versuchen unsere Teammeetings zu protokollieren und diese "Meeting Minutes" 
 Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 ***
+
+### 21-12-2020
+by marie
+
+
+- ldap-Plugin für firebase? -> Todo: recherchieren
+
+**Workflow: Reviews**
+
+- rotierendes System mit Möglichkeit zum Überspringen
+- Reviewer:in wird direkt im Pull Request in github angefordert
+- je nach Notwendigkeit auch noch zweite:n Reviewer:in hinzuziehen (z.B. für Fachwissen)
+- Fabi erstellt Guideline, kommt ins Wiki
+
+**Workflow: Aufgabenverteilung**
+
+- issue-Dependencies darstellen, indem man im issue auf andere verweist: z.B. in #10 schreiben "requires #2, #4"
+- freie Auswahl
+
+**Workflow: Meilensteine**
+
+- haben schon zwei:
+  - Treffen mit Julia am 11.1. zur Präsentation des UI-Design
+  - MVP (Minimum Viable Product) bis Ende Januar
+- später auch beibehalten und weitere Meilensteine planen
+
+Was ist unser MVP? -> müssen wir noch genau festlegen
+> Wikipedia: "Ein Minimum Viable Product, wörtlich ein „minimal überlebensfähiges Produkt", ist die erste minimal funktionsfähige Iteration eines Produkts, das entwickelt werden muss, um mit minimalem Aufwand den Kunden-, Markt- oder Funktionsbedarf zu decken und handlungsrelevantes Feedback zu gewährleisten."
+
+**Trusted Web Activity**
+
+- sollen TWA in unsere Anforderungen aufnehmen
+  - must have
+  - Fabi schätzt den Aufwand gering ein
+  - kommt in die nicht-funktionalen Anforderungen
+
+**Content-Hosting**
+
+- Alex würde Videos nicht auf youtube posten, sondern Server der MI nutzen: Videos über URL adressieren und so einbinden
+  - Grund: erwartet besondere Anforderungen an unseren Player (Bsp. Nike-App: Timer, ...)
+  - Grund: brauchen eh eine eigene Lösung für Audiodateien
+  - planen weiterhin mit youtube (zumindest für MVP) 
+  - mögliches rechtliches Problem, wenn die Dateien auf dem MI-Server liegen?
+
+- Audiodateien können nicht auf youtube liegen
+  - entweder finden wir eine Audio-Alternative für youtube oder wir hosten selbst
+  - selbst hosten scheint uns nicht trivial und hat Potential das ganze Projekt zu verzögern
+  - vorerst: hosten über firestore! => MVP
+ 
+
+Klarstellung: Teams grade nur vorläufig (bis zur KW 2)
+
+***
 ### 2020-12-21
 
 by Fabi
