@@ -3,6 +3,30 @@ Wir versuchen unsere Teammeetings zu protokollieren und diese "Meeting Minutes" 
 Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 ***
+### 2020-12-21
+
+by Fabi
+
+Teilnehmer: nur Fabi und Alex
+
+Besprechung über den UR-Fit Technologie-Stack:
+- ergänzung von pupeteer für ui testing
+- Vorschlag: für das backend eine geeignete cloud lösung wählen z.b. mongodb atlas oder firebase
+- vorzüge firebase:
+  - authentifizierung (möglicherweise gibt es ein firebase authentication ldap plugin)
+  - firebase realtime database
+  - firestore für daten
+  - koste würde das rechenzentrum tragen
+- Vorschlag für Video und Audiohosting (statt YouTube) von Alex:
+  - bereitstellen der videos von einem server der medieninformatik
+  - idee: videos liegen auf dem server und sind über eine url addressierbar
+  - xml datei für metadaten zu den videos
+  - hochladen/verwalten/zugriff über `ftp` mit vermutlich zwei usern: 1) Verwaltung-UrFit, 2) UR-Fit-live
+- Themawechsel: Bereitstellung der App in PlayStore als TWA
+  - TWA ([Trusted Web Activity](https://developers.google.com/web/android/trusted-web-activity)) in Anforderungsdokumentation (Meinung Alex: must have) mit aufnehmen
+
+
+***
 ### 2020-12-18
 
 by Fabi
