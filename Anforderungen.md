@@ -6,6 +6,7 @@ Nicht-funktionale Anforderungen
 - Die Inhalte der Anwendung sollen, aus Gründen des Lizenzierung und zur Bildung eines Gemeinschaftsgefühls nur Mitgliedern der Universität zur verfügung stehen.
 - Die Anwendung soll das Corporate-Design der Universität nutzen.
 - Die Anwendung soll zunächst in Deutscher Sprache verfügbar sein, aber die Möglichkeit bieten weitere Sprachen hinzuzufügen.
+- Die Anwendung soll als TWA im Google Play Store veröffentlicht werden.
 
 Funktionale Anforderungen in Form von Epics und User Stories
 =====
