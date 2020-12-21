@@ -41,21 +41,27 @@ _(to be decided)_[**preact-router**](https://github.com/preactjs/preact-router)
 - library implementing best-practices for caching and routing strategies
 - toolbox for service-worker
 
+Authentication
+---
+**ldap**
+- authentication with uni-regensburg account
+
 Backend
 ---
-
-[**MongoDB**](https://www.mongodb.com/try/download/community)
-- standard document database
-- supports filter and indexing
-- search support is unclear
+**- cloud solution (tbd) - **
 
 Testing
 ---
-_(to be decided)_[**Jest**](https://jestjs.io/)
+[**Jest**](https://jestjs.io/)
 - Js test framework (alternative for mocka)
 
-_(to be decided)_[**jest-preset-preact**](https://github.com/preactjs/jest-preset-preact)
+[**jest-preset-preact**](https://github.com/preactjs/jest-preset-preact)
 - preset containing all required configuration für preact
+
+[**Puppeteer**](https://github.com/puppeteer/puppeteer)
+- headless chrome browser
+- can be used for UI-Testing
+
 
 Bundler
 ---
