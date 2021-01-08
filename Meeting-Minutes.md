@@ -4,9 +4,45 @@ Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 ***
 
-### 21-12-2020
+### 2021-01-08
+
 by marie
 
+**Besprechung CI/CD-Workflow**
+
+- Review als Teil bzw. Startpunkt -> löst den Workflow aus
+- auf jeden Fall ESlint
+- automatische Tests sollten vor dem Code Review stattfinden (damit da schon möglichst wenig Fehler/Probleme drin sind)
+- Veröffentlichung macht da nicht in jedem Schritt Sinn -> CI vs CD!
+  - wie können wir das im Web überhaupt sinnvoll machen? => zip?
+  - zip bereitstellen erst, wenn es eine release-Version gibt
+
+
+**Vorstellung des Designs** (Isi+Marie): Screens von Isi in Axure erstellt
+
+- alle Screens durchgegangen und besprochen
+- offen:
+  - wo ist die Suche? wie kann man suchen?
+  - 'sortieren'-Funktion noch unklar
+
+- feedback:
+  - Beschreibungen sinnvoll (im Kategorienmenü) als Untertitel oder info-Button oder _ausklappbares Card-Item_ -> Listenoption besser (2. Variante)
+  - sieht gut umsetzbar aus
+  - Content-Screen wirkt etwas leer (vlt. nächstes Video drunter anzeigen? an sich aber kein Problem für Nutzer:innen)
+  - Text-Content: Möglichkeit zum Bilder einbinden? Formatierung (markdown zu html machbar)?
+  - Uploadmaske: per eigener Sub-URL in der App per RZ-Authentifizierung oder extra Passwort
+  - Feedback: Eingabe prüfen, um injection und Probleme zu verhindern
+
+**Probleme mit LDAP?**
+
+- "Ich habe gerade mit dem Rechenzentrum telefoniert und für die LDAP-Anfrage an den Server der Uni benötigen wir ein Zertifikat der DFN und für das müssen wir versichern, dass der Server der die Anfrage sendet sicher ist und regelmäßig gewartet wird...Es gibt auch die Möglichkeit einen Server vom Rechenzentrum zu mieten, welcher das gewährleistet, aber der kostet. Eine weitere Möglichkeit wäre die Verifizierung durch einen reverse proxy und single sign-on zu gestalten. Er erkundigt sich und gibt nochmal Bescheid."
+- Möglichkeit für erste Implementierung: eigenes User-System mit Checkbox "Bin Mitglied der UR" per firebase authentication
+- Probleme müssen klar kommuniziert werden!
+
+***
+
+### 2020-12-21
+by marie
 
 - ldap-Plugin für firebase? -> Todo: recherchieren
 
