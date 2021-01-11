@@ -4,6 +4,33 @@ Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 ***
 
+### 2020-01-11
+
+marie
+
+**Designvorstellung für Julia und Ronja**
+
+- Vorstellung der einzelnen Screens (erstmal alle durchgegangen und erklärt)
+  - Julia: Favoriten als Startseite vlt. nicht perfekt -> aktuelle Events sollten da auf der Startseite sein (hatten wir aber schon besprochen und nicht als muss festgelegt, soll aber im Hinterkopf sein - könnte dann von anderen erweitert werden)
+- leider immer noch keine Antwort der TK bzgl. der Nutzung der Videos/Inhalte
+- bei der ADH sind aber einige Online-Kurs (https://www.adh.de/service/hsp-onlinekurse/)
+- Logo: soll bis Ende Januar fertig sein
+- Mensa: Gespräch in Planung
+- "perfektes Design" jetzt nicht so wichtig
+- Marie schickt den beiden die Screens, die dann auch genutzt werden dürfen
+
+
+**Dev-Besprechung**
+
+- Manu hat die github actions ausprobiert
+- gibt Probleme mit preact und jest -> das Testing aufzusetzen ist das Problem (nicht die actions)
+- ausführen bei jedem Pull Request
+- noch nicht alles so ganz klar, aber möglichst viele Unklarheiten geklärt
+- code-guidelines: müssen wir besprechen bevor wir zum Programmieren anfangen -> https://developer.mozilla.org/en-US/docs/MDN/Guidelines/Code_guidelines/JavaScript
+- Fabi schreib Coding-Guidelines und Review-Guidelines ins Wiki (Workflow and Conventions)
+
+***
+
 ### 2021-01-08
 
 by marie
