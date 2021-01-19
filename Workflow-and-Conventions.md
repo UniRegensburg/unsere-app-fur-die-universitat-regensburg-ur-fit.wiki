@@ -16,7 +16,9 @@ The **hotfix** branch is a temporary branch, which should get created when the c
 ### 6. NEW: Fix
 The **fix** branch is a temporary branch, which should get created when the current development branch contains a specific bug or issue, which shouldn't get dissolved into a **feature**. It should be merged into **development** as well as **release** branches.
 
-
+## Coding Guidelines
+For our javascript code we follow the [MDN Guidelines](https://developer.mozilla.org/en-US/docs/MDN/Guidelines/Code_guidelines/JavaScript), for HTML the [W3C Guidelines](https://www.w3schools.com/html/html5_syntax.asp) apply.
+We respect community guidelines from the libraries we use.
 
 ## Additional Guidelines
 While we stick to those branching principles we extend those with some implementing conventions:
