@@ -20,6 +20,29 @@ The **fix** branch is a temporary branch, which should get created when the curr
 For our javascript code we follow the [MDN Guidelines](https://developer.mozilla.org/en-US/docs/MDN/Guidelines/Code_guidelines/JavaScript), for HTML the [W3C Guidelines](https://www.w3schools.com/html/html5_syntax.asp) apply.
 We respect community guidelines from the libraries we use.
 
+## Code Review Guidelines
+For our code review guidelines we take inspriration from [Google's Engineering Practices documentation](Google's Engineering Practices documentation)
+Our general approach to code review is getting an overview over the pull request first, than reviewing the main parts of the change and third dealing with the rest (additional information [here](https://google.github.io/eng-practices/review/reviewer/navigate.html)). We do not want to spend to much time on code reviews. Therefore we focus on keeping our pull requests small in size. Reviewers should spent not more than 30 minutes on a code review.
+
+### What do we look for:
+In general we follow the advice from google's engineering practice found [here](https://google.github.io/eng-practices/review/reviewer/looking-for.html).
+
+Our main focus is:
+1) Does the code solve the issue it is linked to?
+2) Does the code follow our coding guidelines?
+3) Is the code more complex than it needs to be?
+4) Is the code readable for other engineers?
+5) Might the code conflict with any upcoming changes?
+
+### How we give Feedback:
+
+Giving valuable feedback in a respectful manner is our main goal as a reviewer.
+- We respect each others work and intentions and do not easily dismiss any contribution to our project.
+- We focus our feedback on the code and not the author of the code.
+- We stay humble and know that there is never a perfect solution.
+
+The blog posts from [Philipp Hauer](https://phauer.com/2018/code-review-guidelines/) and the [Chromium Dev Teams](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/cr_respect.md) guide our efforts on respectful code reviews.
+
 ## Additional Guidelines
 While we stick to those branching principles we extend those with some implementing conventions:
 ### No direct pushes to development
