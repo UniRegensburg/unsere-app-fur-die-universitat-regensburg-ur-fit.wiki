@@ -13,6 +13,7 @@ marie
 - Entscheidung: wir wechseln zu react (Manu pusht das neue Projekt direkt ins repo)
   - direkt das template für PWA (see [this](https://create-react-app.dev/docs/making-a-progressive-web-app/))
 - github-action hat Manu schon vorbereitet, pusht er dann auch
+- fabi hat coding guidelines und code review guidelines im wiki ergänzt
 
 
 ***
