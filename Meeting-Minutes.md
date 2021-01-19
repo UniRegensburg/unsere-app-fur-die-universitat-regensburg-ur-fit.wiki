@@ -4,6 +4,19 @@ Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 ***
 
+### 2020-01-19
+
+marie
+
+- kurzum: preact funktioniert nicht mit jest, wenn die material components (bzw. dieser [wrapper](https://material.preactjs.com/)) genutzt werden
+  - der wrapper ist deprecated, das steht aber leider nicht auf der homepage, sondern im [githup-repo](https://github.com/prateekbh/preact-material-components) -> das nervt!!
+- Entscheidung: wir wechseln zu react (Manu pusht das neue Projekt direkt ins repo)
+  - direkt das template für PWA (see [this](https://create-react-app.dev/docs/making-a-progressive-web-app/))
+- github-action hat Manu schon vorbereitet, pusht er dann auch
+
+
+***
+
 ### 2020-01-11
 
 marie
