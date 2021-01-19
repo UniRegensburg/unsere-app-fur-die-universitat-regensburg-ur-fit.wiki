@@ -21,8 +21,7 @@ For our javascript code we follow the [MDN Guidelines](https://developer.mozilla
 We respect community guidelines from the libraries we use.
 
 ## Code Review Guidelines
-For our code review guidelines we take inspriration from [Google's Engineering Practices documentation](Google's Engineering Practices documentation)
-Our general approach to code review is getting an overview over the pull request first, than reviewing the main parts of the change and third dealing with the rest (additional information [here](https://google.github.io/eng-practices/review/reviewer/navigate.html)). We do not want to spend to much time on code reviews. Therefore we focus on keeping our pull requests small in size. Reviewers should spent not more than 30 minutes on a code review.
+For our code review guidelines we take inspiration from [Google's Engineering Practices documentation](https://google.github.io/eng-practices/review/reviewer/). Our general approach to code review is getting an overview over the pull request first, than reviewing the main parts of the change and third dealing with the rest (additional information [here](https://google.github.io/eng-practices/review/reviewer/navigate.html)). We do not want to spend to much time on code reviews. Therefore **we focus on keeping our pull requests small in size**. Reviewers should spent not more than 30 minutes on a code review.
 
 ### What do we look for:
 In general we follow the advice from google's engineering practice found [here](https://google.github.io/eng-practices/review/reviewer/looking-for.html).
@@ -37,7 +36,7 @@ Our main focus is:
 ### How we give Feedback:
 
 Giving valuable feedback in a respectful manner is our main goal as a reviewer.
-- We respect each others work and intentions and do not easily dismiss any contribution to our project.
+- We respect each others work and do not easily dismiss any contribution to our project.
 - We focus our feedback on the code and not the author of the code.
 - We stay humble and know that there is never a perfect solution.
 
