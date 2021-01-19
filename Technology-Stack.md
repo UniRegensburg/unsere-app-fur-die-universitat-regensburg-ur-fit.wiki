@@ -1,24 +1,20 @@
 UI Framework
 ---
-
-[**Material Components for Preact**](https://material.preactjs.com/)
+[**Material Components for React**](https://material-ui.com/)
 - lightweight
 - built for mobile
 - treeshakeable
 
 Frontend Javascript
 ---
-
-[**Preact**](https://preactjs.com/)
-- React but super lightweight (80% lighter and 20% faster)
+[**React**](https://reactjs.org/)
 - declarative
 - built in reactivity
 - template and js in one file
-- very good PWA support
+- good PWA support
 
 Frontend state management
 ---
-
 _(to be decided)_[**redux-zero**](https://github.com/redux-zero/redux-zero)
 - global state for the client
 - ensures one way data flow for the client application
@@ -28,8 +24,7 @@ _(to be decided)_[**redux-zero**](https://github.com/redux-zero/redux-zero)
 
 Web-Gateway (not official lingo)
 ---
-
-_(to be decided)_[**preact-router**](https://github.com/preactjs/preact-router)
+_(to be decided)_**react-router**
 - simple rounting for preact components
 - can connect pract components with the address bar
 
@@ -55,9 +50,6 @@ Testing
 [**Jest**](https://jestjs.io/)
 - Js test framework (alternative for mocka)
 
-[**jest-preset-preact**](https://github.com/preactjs/jest-preset-preact)
-- preset containing all required configuration für preact
-
 [**Puppeteer**](https://github.com/puppeteer/puppeteer)
 - headless chrome browser
 - can be used for UI-Testing
@@ -75,5 +67,5 @@ Tooling
 [**pwa-asset-generator**](https://github.com/onderceylan/pwa-asset-generator)
 - can gereate assets for pwa manifest file
 
-[**preact-cli**](https://preactjs.com/cli)
-- create ready-to-go preact project
+[**create-react-app**](https://create-react-app.dev/)
+- create ready-to-go react project
