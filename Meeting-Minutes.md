@@ -4,6 +4,42 @@ Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 ***
 
+### 2020-01-21
+
+marie
+
+**Besprechung mit Alex**
+
+Welche Formen (automatischer) Tests habt ihr in euren Arbeitsablauf integriert?
+
+- github actions beredet
+- Tests sollen aber auch lokal von den Devs durchgeführt werden
+
+
+Wie sieht der aktuelle CI-Workflow aus? Funktioniert das bereits oder gibt es Probleme?
+
+- CI: möglich Anwendung zu starten so wie sie im repo liegt?
+  - git hooks setzen: script auf server, das das repo runterlädt und die Anwendung installiert und startet -> so ein hook kann bei jedem merge in den master laufen (dann kann man die aktualisierte Version im Netz haben) 
+  - das geht auch von github actions aus (hooks wären etwas schöner)
+  - Fabis Server aus der BA: können wir nutzen, auch per url -> Auslieferung
+
+Könnt Ihr realistisch bis Ende Januar eine erste, lauffähige Version mit ersten implementierten Features eurer Anwendung bereitstellen?
+
+- Design steht, noch nichts implementiert
+- unsere App als Container für verschiedene Funktionen -> großer Rahmen, den sollten wir bis Ende Januar haben
+- Container schaffen, Webanwendung starten, Login (als erstes, übergreifendes), Features können danach kommen (die gehen dann vlt auch fix, modularisiert ergänzen)
+- Meilenstein: nicht leere react-App, sondern Rahmen mit Design (vlt. nur der Startseite)
+- CI auch wichtig: dann immer aktuelle Version per URL erreichbar und anschaubar (automatisierter Weg)
+
+Probleme: LDAP
+
+- Server mit DFN-Zertifikat: kein Problem, gibts in der MI (z.B. Wiki-, Projekt-Server)
+- müssen ihm technisch sagen, wie das in unserer Anwendung funktioniert
+- reverse-proxy vlt wirklich am einfachsten: zertifizierter Server macht LDAP-Anfrage, Anwendung liegt woanders
+- sigle-sign on: würde dann über Webserver der Uni laufen (komfortabelste Variante!) -> nochmal beim RZ nachfragen und auf der Homepage schauen!
+
+***
+
 ### 2020-01-19
 
 marie
