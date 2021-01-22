@@ -37,3 +37,8 @@ Detail screen for mensa offer:
 Feedback screen:
 
 ![a_feedback](https://user-images.githubusercontent.com/40853256/104216233-114c9500-543a-11eb-9dcb-89353ff94bce.png)
+
+Color theme:
+
+![color8](https://user-images.githubusercontent.com/40853280/105500829-baf61680-5cc3-11eb-9e03-eecaed53a58a.png)
+FBF9F9, 86A5B6, 00817B, A7525E, 2E303C
