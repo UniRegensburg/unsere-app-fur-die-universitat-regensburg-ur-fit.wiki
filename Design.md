@@ -1,6 +1,6 @@
 We designed a prototype whose screens can be seen below (implemented by Isabell in [axure](https://www.axure.com/)).
 
-For the layout the [web material components](https://material-components.github.io/material-components-web-catalog/#/) with the [preact-material-components](https://material.preactjs.com/)-wrapper will be used.
+For the layout the [web material components](https://material-ui.com/components/buttons/) will be used.
 
 Login screen:
 
