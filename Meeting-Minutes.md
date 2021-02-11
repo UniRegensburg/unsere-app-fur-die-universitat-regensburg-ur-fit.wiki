@@ -4,7 +4,32 @@ Neue Einträge bitte oben hinzufügen und die Formatierung beachten.
 
 ***
 
-### 2020-01-21
+### 2021-02-11
+
+marie
+
+**Besprechung mit Alex**
+
+- Anmerkungen zur Demo
+  - bessere Lösung für die Größe des iFrame mit youtube-Content finden
+  - Verortungsmöglichkeit für Nutzer fehlt: wo bin ich grade in der App?
+  - login-Status ist nicht klar
+  - landing page (Home) ist nicht als solche erkennbar
+  - evtl. noch Zeit in ordentlichere fake-Daten stecken: damit die App auch wirklich wie die App aussieht, die sie werden soll
+  - wording: "NDS-Account" evtl. unklar, "RZ-Account" besser?
+- Anmerkungen zur Roadmap
+  - sehr technisch, kein Plan für die features (wann ist was fertig? was ist der Benefit für user?)
+  - mehr in feature-Metapher arbeiten!
+  - aus technischer Perspektive ein sinnvoller Plan
+- Gleichgewicht finden: fertige App liefern vs. technische Aspekte vollständig verstehen und optimale Lösung finden
+- Impressum: später evtl. auf Uni-Impressum verlinken und Formulierungen für z.B. Youtube ergänzen (dafür gibt es Generatoren), derweil App als WIP herausstellen und Alex Daten angeben
+- feedback-email: ur.fit.app@mailman.uni-regensburg.de (von Alex eingerichtet, leitet Mails an das dev-Team)
+- Upload mit Rollen: vorbereiten und mit unserem Accounts testen
+- Ende nächster Woche: Mail an Alex, was er sich in der App anschauen und ausprobieren kann
+
+***
+
+### 2021-01-21
 
 marie
 
