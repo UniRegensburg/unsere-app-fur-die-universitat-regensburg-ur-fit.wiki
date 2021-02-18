@@ -38,6 +38,10 @@ Feedback screen:
 
 ![a_feedback](https://user-images.githubusercontent.com/40853256/104216233-114c9500-543a-11eb-9dcb-89353ff94bce.png)
 
+Data upload:
+
+![upload-screen](https://user-images.githubusercontent.com/40853256/108332212-d6274980-71cf-11eb-8872-509b591c94c0.jpeg)
+
 Color theme:
 
 ![color8](https://user-images.githubusercontent.com/40853280/105500829-baf61680-5cc3-11eb-9e03-eecaed53a58a.png)
