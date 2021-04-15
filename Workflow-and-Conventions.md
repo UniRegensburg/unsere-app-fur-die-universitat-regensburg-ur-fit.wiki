@@ -15,6 +15,8 @@ The **feature** branch is a temporary branch, which can exist multiple times ins
 The **hotfix** branch is a temporary branch, which should get created when the current released **main** isn't working correctly. It's forked from the latest **main** version and once finished, it should get merged into every other branch or at least back into **main** and **development**.
 ### 6. NEW: Fix
 The **fix** branch is a temporary branch, which should get created when the current development branch contains a specific bug or issue, which shouldn't get dissolved into a **feature**. It should be merged into **development** as well as **release** branches.
+### 7. NEW: Refact
+The **refact** branch serves the same purpose as the feature branch, but with the constraint of containing purely commits regarding refactoring.
 
 ## Coding Guidelines
 For our javascript code we follow the [MDN Guidelines](https://developer.mozilla.org/en-US/docs/MDN/Guidelines/Code_guidelines/JavaScript), for HTML the [W3C Guidelines](https://www.w3schools.com/html/html5_syntax.asp) apply.
