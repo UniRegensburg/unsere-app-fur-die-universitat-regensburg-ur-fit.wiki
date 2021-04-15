@@ -58,7 +58,7 @@ To prevent searching for the right branch(es) when working on one or more issues
 ### Notification on hotfix
 Once there is the need to create an **hotfix**, every member should get informed, so they can prepare to merge the hotfix in their current working branch (**feature**).
 
-![branch flow graphic](https://cdn.discordapp.com/attachments/785428376310775827/786953896819818516/GitGraphs.png)
+![branch flow graphic](https://cdn.discordapp.com/attachments/785428376310775827/832386741724774450/Diagram.png)
 
 ## Naming conventions inside git/GitHub
 To provide consistency over the whole project - we decided to give all places on GitHub, which are accessible by us or future developers a specific naming convention:
