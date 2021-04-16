@@ -54,6 +54,13 @@ Hier sind einige Informationen zusammengetragen, die für die Fortsetzung der Ar
 
 - verschiedene Ideen dazu: vom Admin vorgeschlagene Inhalte, neue Inhalte, passender Inhalte auf Basis früherer Aktivität
 
+**Rollensystem für den Upload**
+
+- es ist möglich (und womöglich sinnvoll) nur bestimmten Nutzer:innen Zugang zum Upload-Screen zu geben
+- die Voraussetzungen dafür sind schon geschaffen
+  - während des Authentifizierung werden aktuell claims gesetzt, eine Abfrage nach "admin" ist damit möglich
+  - auch an anderen Stellen könnte diese Rollenunterscheidung implementiert werden
+
 Die ursprünglich gesammelten Anforderungen sind [hier](https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-ur-fit/wiki/Anforderungen) festgehalten worden.
 
 ## Potentielle Probleme (und ihre Lösungen)
@@ -65,8 +72,10 @@ Die ursprünglich gesammelten Anforderungen sind [hier](https://github.com/UniRe
 
 **Was ist, wenn die App nicht mehr auf dem Server der Medieninformatik laufen soll?**
 
-- ... (todo)
+- Die App kann auf jedem beliebigen Linux-Server laufen.
+- Die entsprechenden Prozesse und Konfigurationen müssen auf den neuen Server überführt bzw. eingerichtet werden.
+- Für die Authentifizierung über die Server der Universität Regensburg wird ein zertifizierter Server der Universität Regensburg benötigt (ob dieser Server Teil der Medieninformatik oder des Rechenzentrums ist, spielt dabei keine Rolle).
 
 **Was ist zu tun, damit die App als _trusted web app_ im Appstore aufgeführt werden kann?**
 
-- ... (todo)
+- Hinweise hierzu sind [hier](https://github.com/UniRegensburg/unsere-app-fur-die-universitat-regensburg-ur-fit/wiki/Guidelines-regarding-TWA) festgehalten.
