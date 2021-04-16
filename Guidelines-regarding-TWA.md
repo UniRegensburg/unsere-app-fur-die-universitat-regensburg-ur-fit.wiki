@@ -14,8 +14,8 @@ Have the right signing credentials (Key and Password) from "Alexander.Bazo@ur.de
 
 If you wanna change the URL, you can do this pretty easily:
 1. You install https://github.com/GoogleChromeLabs/bubblewrap in your npm environment (recommended globally) and rebuild the TWA in the root directory of this repo with the steps described in the bubblewrap repo with the new URL to the manifest. The manifest is normally adressable under DOMAIN.COM/manifest.json (e.g. https://urfit.software-engineering.education/manifest.json or in your case your new URL/manifest.json). Make sure the manfiest is accesible!
-2. While building you get asked from which site your content is delivered. As far as you used the correct url in the step above there should be your URL now. If not, make sure that you deliver the content from your URL.
-3. At the end of the building process, bubblewrap asks you for the keystore and signing. **DON'T** generate a new one. Instead use the android.keystore with the credentials you recieved.
+2. While building (in the init step) you get asked from which site your content is delivered. As far as you used the correct url in the step above there should be your URL now. If not, make sure that you deliver the content from your URL.
+3. At the end of the building (in the init step) process, bubblewrap asks you for the keystore and signing. **DON'T** generate a new one. Instead use the android.keystore with the credentials you recieved.
 4. Bubblewrap generates four different files. Use the generated AAB file to upload it to the playstore.
 5. Make sure your new URL has an open path to DOMAIN.COM/.well-known/assetlinks.json. This is necessary to activate the SSB on your smartphone when the app is downloaded from the app store. If the SSB is not activated, the app will launch in a custom tab.
 
