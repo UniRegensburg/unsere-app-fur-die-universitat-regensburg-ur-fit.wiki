@@ -60,8 +60,8 @@ Die ursprünglich gesammelten Anforderungen sind [hier](https://github.com/UniRe
 
 **Wie "schlimm" ist es, wenn firebase nicht genutzt werden kann oder darf?**
 
-- nicht so schlimm
-- ... (todo)
+- Der Wechsel von Firebase zu einer alternativen Datenbanktechnologie ist möglich, allerdings werden die mächtigen Funktionen von Firebase (caching, event driven updates, etc.) vielseitig eingesetzt.
+- Ein Wechsel wäre mit erheblichem Arbeitsaufwand verbunden.
 
 **Was ist, wenn die App nicht mehr auf dem Server der Medieninformatik laufen soll?**
 
