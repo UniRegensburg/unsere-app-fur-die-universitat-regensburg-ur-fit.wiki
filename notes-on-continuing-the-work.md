@@ -19,6 +19,13 @@ Hier sind einige Informationen zusammengetragen, die für die Fortsetzung der Ar
 
 - eine globale oder lokale (alle Inhalte vs. Inhalte einer (Sub-)Kategorie) Suche nach Titel, Länge oder Tags würde Nutzer:innen einen Mehrwert bringen
 - eine Filterfunktion mit diesen drei Attributen würde den gleichen (oder sogar mehr?) Mehrwert bringen
+- wird nicht nativ von Firestore unterstützt, kann aber durch verschiedene Frameworks ermöglicht werden
+
+**Sortieren der Inhalte**
+
+- die Anforderung, die Inhalte nach Länge zu sortieren, konnte in der gegebenen Zeit nicht mehr umgesetzt werden (siehe Issue #131)
+- eine Möglichkeit nach verschiedenen Attributen zu sortieren, würde für Nutzer:innen auf jeden Fall einen Mehrwert bieten
+- von Firestore wird ein solcher Use Case sehr gut unterstützt
 
 **Gamification**
 
